@@ -5,6 +5,8 @@ Here you can get a release of Thaumic Tinkerer to play. If all you're interested
 **Version Index**  
 [Minecraft 1.5.1/2](https://github.com/Vazkii/ThaumicTinkerer/wiki/_preview#minecraft-1512)  
 
+#### [I don't care! Get me the latest release!](https://github.com/Vazkii/ThaumicTinkerer/wiki/_preview#10)
+
 ## Minecraft 1.5.1/2
 
 **Release Index**  
