@@ -1,0 +1,26 @@
+# Mod Releases
+
+Here you can get a release of Thaumic Tinkerer to play. If all you're interested in is the release, you want to click "Download Universal", the repository tag option will redirect you to the tag in this repository of the mod's code at that release. The Version and Release indexes will allow you to easilly navigate this page. You can find the mod's changelog here.
+
+**Version Index**  
+[Minecraft 1.5.1/2](https://github.com/Vazkii/ThaumicTinkerer/wiki/_preview#minecraft-1512)  
+
+## Minecraft 1.5.1/2
+
+**Release Index**  
+[Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/_preview#10)
+
+***
+
+### 1.0 
+**Released @ 18/May/2013**  
+
+Compiled For:  
+* MCP: 7.45 (Searge Names)
+* Forge 695  
+* Thaumcraft 3.0.5  
+
+**Download Universal**  (todo)  
+**[Changelog](https://github.com/Vazkii/ThaumicTinkerer/wiki/_preview#release-10)**  
+**[Repository Tag](https://github.com/Vazkii/ThaumicTinkerer/tree/1.0)**  
+***
