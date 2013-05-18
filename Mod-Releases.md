@@ -1,6 +1,8 @@
 # Mod Releases
 
-Here you can get a release of Thaumic Tinkerer to play. If all you're interested in is the release, you want to click "Download Universal", the repository tag option will redirect you to the tag in this repository of the mod's code at that release. The Version and Release indexes will allow you to easilly navigate this page. You can find the mod's changelog here.
+Here you can get a release of Thaumic Tinkerer to play. If all you're interested in is the release, you want to click "Download Universal", the repository tag option will redirect you to the tag in this repository of the mod's code at that release. The Version and Release indexes will allow you to easilly navigate this page. You can find the mod's changelog [here](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog).
+
+When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_DATA.txt file. That file contains the data about the release you downloaded, if you're unsure. The data is similar to what's found here.
 
 **Version Index**  
 [Minecraft 1.5.1/2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#minecraft-1512)  
