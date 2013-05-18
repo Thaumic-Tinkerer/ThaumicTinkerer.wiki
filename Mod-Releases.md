@@ -24,7 +24,7 @@ Compiled For:
 * Forge 695  
 * Thaumcraft 3.0.5  
 
-**Download Universal**  (todo)  
+**[Download Universal](http://adf.ly/PEHWt)**  
 **[Changelog](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)**  
 **[Repository Tag](https://github.com/Vazkii/ThaumicTinkerer/tree/1.0)**  
 ***
