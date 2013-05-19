@@ -1,5 +1,5 @@
 **Release Index**  
-[Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)
+[Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)  
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
 
