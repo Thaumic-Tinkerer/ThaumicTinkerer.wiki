@@ -7,7 +7,7 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 **Version Index**  
 [Minecraft 1.5.1/2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#minecraft-1512)  
 
-#### [I don't care! Get me the latest release!](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#101)
+#### [I don't care! Get me the latest release!](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#102)
 
 ## Minecraft 1.5.1/2
 
@@ -26,7 +26,7 @@ Compiled For:
 * Forge 695  
 * Thaumcraft 3.0.5  
 
-**Download Universal**  (download pending)  
+**[Download Universal](http://adf.ly/PGapM)**  
 **[Changelog](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)**  
 **[Repository Tag](https://github.com/Vazkii/ThaumicTinkerer/tree/1.0.2)**  
 ***
