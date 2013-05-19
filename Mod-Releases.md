@@ -18,7 +18,7 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 
 *** 
 
-### 1.0.1
+### 1.0.2
 **Released @ 19/May/2013**  
 
 Compiled For:  
