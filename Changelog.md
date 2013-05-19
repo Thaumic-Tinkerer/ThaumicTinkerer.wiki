@@ -7,7 +7,7 @@
 
 ### Release [1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#102)
 * Fixed bug where the Tool Dynamism Tablet would break any block instant (including bedrock, etc.).
-* Fixed bug where picking smokey quartz in creative mode trough middle click would give a stone slab.
+* Fixed bug where picking smokey quartz in creative mode through middle click would give a stone slab.
 * Fixed bug where the Tool Dynamism Tablet and Arcane Transmuator weren't dropping their inventory upon being broken.
 * Fixed bug where the Tool Dynamism Tablet would leave fake block cracks behind when broken while breaking a block.
 * Fixed bug where the ID for the Silk Cutter and Fortunate Maul were wrong, and would try to set with otherworldly IDs.
