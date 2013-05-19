@@ -1,6 +1,23 @@
 **Release Index**  
+[Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
+
+***
+
+### Release [1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#102)
+* Fixed bug where the Tool Dynamism Tablet would break any block instant (including bedrock, etc.).
+* Fixed bug where picking smokey quartz in creative mode trough middle click would give a stone slab.
+* Fixed bug where the Tool Dynamism Tablet and Arcane Transmuator weren't dropping their inventory upon being broken.
+* Fixed bug where the Tool Dynamism Tablet would leave fake block cracks behind when broken while breaking a block.
+* Fixed bug where the ID for the Silk Cutter and Fortunate Maul were wrong, and would try to set with otherworldly IDs.
+* Fixed some typos in the mod's researches (thanks TheWhiteWolves).
+* Added configuration settings for the Arcane Transmutator.
+* Nerfed the Arcane Transmutator to take twice as much vis.
+* Added the Tenebris (dark) aspect to smokey quartz.
+* Buffed the charge time of the Sigil of Memories from 5 seconds to 3 seconds.
+* Shifted the Gaseous Glowstone research to the left, so as not to clash with Thaumic Bees.
+* Added 3 new items (research 'em!).
 
 ***
 
