@@ -17,6 +17,7 @@
 * Changed the Wand of Uprising research item text to be a bit less confusing.
 * Added the Fume Dissipator, a new item (gets auto researched after you know both gases)
 * Tweaked the Tool Dynamism Tablet renderer to show a dot where it's facing.
+* Further nerfed the Wand of the Tinkerer recharge time, as to make the Wand of the Thaumaturge a more desirable upgrade.
 * Added the ability to rotate the Tool Dynamism Tablet using a wand.
 * Added 2 new researchable items.
 
