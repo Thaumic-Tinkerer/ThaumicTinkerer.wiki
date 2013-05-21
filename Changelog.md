@@ -1,7 +1,24 @@
 **Release Index**  
+[Release 1.0.3](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-103)  
 [Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)  
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
+
+***
+
+### Release [1.0.3](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#103)
+* Fixed bug where Spellbinding Cloth would crash the game upon being broken.
+* Fixed bug where Warded Chests would crash dedicated servers when being opened.
+* Fixed Goliath's Leggings not protecting against all damage.
+* Fixed Goliath's Leggings not being able to get the repair enchant.
+* Fixed Item Render Shifts on the Tool Dynamism Tablet renderer.
+* Fixed Wand of the Tinkerer recipe using the wrong wand.
+* Fixed Wand of Uprising recipe using mirrored glass rather than quicksilver.
+* Changed the Wand of Uprising research item text to be a bit less confusing.
+* Added the Fume Dissipator, a new item (gets auto researched after you know both gases)
+* Tweaked the Tool Dynamism Tablet renderer to show a dot where it's facing.
+* Added the ability to rotate the Tool Dynamism Tablet using a wand.
+* Added 2 new researchable items.
 
 ***
 
