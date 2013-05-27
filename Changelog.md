@@ -1,8 +1,21 @@
 **Release Index**  
+[Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-104)  
 [Release 1.0.3](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-103)  
 [Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)  
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
+
+***
+
+### Release [1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#104)
+* Fixed bug where the Stopwatch of the Timetwister would crash dedicated servers upon teleporting a player.
+* Rewrote the render for the fluxometer, which should make it behave properly in other setups, not sure, as I can't reproduce the bug where it fails to render.
+* Changed the sound on the warded chest, when opened by the wrong player, to be more adequate.
+* Changed the Fume Dissipator recipe to need to be researched previously, as to fix issues with people that had acquired the predecessors before the 1.0.3 release.
+* Added a config option to configure if the wand of dislocation should or not pickup blocks with tile entities (chests, mob spawners, etc.)
+* Added 4 new enchantments (need to be researched ;P)
+* Added a new type of block, that you also need to research.
+* Tweaked the mcmod.info file to include information that researches from the mod are prefixed as [TT], information is good.
 
 ***
 
