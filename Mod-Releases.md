@@ -12,7 +12,7 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 ## Minecraft 1.5.1/2
 
 **Release Index**  
-[Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)  
+[Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)  
 [Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#104)  
 [Release 1.0.3](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#103)  
 [Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#102)  
