@@ -1,9 +1,20 @@
 **Release Index**  
+[Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-105)  
 [Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-104)  
 [Release 1.0.3](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-103)  
 [Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)  
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
+
+***
+
+### Release [1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)
+* Fixed bug where the Infernal Bracelet would randomly refuse to recharge.
+* Fixed a typo in the research for Lost Enchantments.
+* Fixed a major bug where the mod would not run in dedicated servers at all. Oops.
+* Fixed phantom stone being unbreakable, even with a wand.
+* Added more safety checking for the TDT, should hopefully fix some dupes.
+* Added the Tome of Knowledge Sharing, a creative item that allows research to be shared through various players, good for co-op play, you can find it in the mod's creative tab or NEI, there's no creative recipe.
 
 ***
 
