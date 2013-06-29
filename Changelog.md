@@ -1,10 +1,17 @@
 **Release Index**  
+[Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-106)  
 [Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-105)  
 [Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-104)  
 [Release 1.0.3](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-103)  
 [Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)  
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
+
+***
+
+### Release [1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)
+* Changed the config option that disables the transmutator to completely remove the research as well.
+* Added 2 new researchable goodies.
 
 ***
 
