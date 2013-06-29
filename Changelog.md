@@ -9,7 +9,7 @@
 
 ***
 
-### Release [1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)
+### Release [1.0.6](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#106)
 * Changed the config option that disables the transmutator to completely remove the research as well.
 * Added 2 new researchable goodies.
 
