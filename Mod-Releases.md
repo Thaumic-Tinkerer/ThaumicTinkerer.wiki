@@ -5,13 +5,14 @@ Here you can get a release of Thaumic Tinkerer to play. If all you're interested
 When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_DATA.txt file. That file contains the data about the release you downloaded, if you're unsure. The data is similar to what's found here.
 
 **Version Index**  
-[Minecraft 1.5.1/2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#minecraft-1512)  
+[Minecraft 1.5.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#minecraft-152)  
 
 #### [I don't care! Get me the latest release!](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)
 
-## Minecraft 1.5.1/2
+## Minecraft 1.5.2
 
 **Release Index**  
+[Release 1.0.6](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#106)  
 [Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)  
 [Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#104)  
 [Release 1.0.3](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#103)  
@@ -19,6 +20,19 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#10)  
 
+*** 
+
+### 1.0.6
+**Released @ 29/June/2013**  
+
+Compiled For:  
+* MCP: 7.45 (Searge Names)
+* Forge 695  
+* Thaumcraft 3.0.5d  
+
+**Download Universal**  (Link Pending)  
+**[Changelog](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-106)**  
+**[Repository Tag](https://github.com/Vazkii/ThaumicTinkerer/tree/1.0.6)**  
 *** 
 
 ### 1.0.5
