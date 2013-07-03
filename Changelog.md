@@ -1,4 +1,5 @@
 **Release Index**  
+[Release 1.0.7](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-107)  
 [Release 1.0.6](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-106)  
 [Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-105)  
 [Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-104)  
@@ -6,6 +7,15 @@
 [Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)  
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
+
+***
+
+### Release [1.0.7](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#107)
+* Fixed a major dupe bug with the TDT and buildcraft/railcraft tanks.
+* Optimized image files. (ZeroLevels)
+* Added the Rune items, they're currently not implemented and do nothing, they may or may not be removed depending on user feedback on a working concept.
+* Added Bottles of Rainwater (check your thauminomicon, right next to the smokey quartz)
+* Added 3 new researchable thingymabobs... I'm running out of substitute names for research...
 
 ***
 
