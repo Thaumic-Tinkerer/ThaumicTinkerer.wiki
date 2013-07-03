@@ -10,7 +10,7 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 ## Minecraft 1.5.2
 
 **Release Index**  
-[Release 1.0.7](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#106)  
+[Release 1.0.7](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#107)  
 [Release 1.0.6](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#106)  
 [Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)  
 [Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#104)  
