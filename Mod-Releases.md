@@ -10,6 +10,7 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 ## Minecraft 1.5.2
 
 **Release Index**  
+[Release 1.0.7](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#106)  
 [Release 1.0.6](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#106)  
 [Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#105)  
 [Release 1.0.4](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#104)  
@@ -20,8 +21,21 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 
 *** 
 
+### 1.0.7
+**Released @ 3/Jul/2013**  
+
+Compiled For:  
+* MCP: 7.45 (Searge Names)
+* Forge 695  
+* Thaumcraft 3.0.5h1  
+
+**Download Universal** (Link Pending)  
+**[Changelog](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-107)**  
+**[Repository Tag](https://github.com/Vazkii/ThaumicTinkerer/tree/1.0.7)**  
+*** 
+
 ### 1.0.6
-**Released @ 29/June/2013**  
+**Released @ 29/Jun/2013**  
 
 Compiled For:  
 * MCP: 7.45 (Searge Names)
