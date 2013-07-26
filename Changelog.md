@@ -1,4 +1,5 @@
 **Release Index**  
+[Release 1.0.8](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-108)  
 [Release 1.0.7](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-107)  
 [Release 1.0.6](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-106)  
 [Release 1.0.5](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-105)  
@@ -7,6 +8,14 @@
 [Release 1.0.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-102)  
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-10)
+
+***
+
+### Release [1.0.8](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#108)
+* Fixed Hyperenergetic Nitor not shining in areas covered by tall grass or snow. (TheWhiteWolves)
+* Fixed the Tool Dymamism Tablet not syncing properly
+* Fixed Weather Crystals not stacking properly
+* Added 3 new pieces of reseach candy
 
 ***
 
