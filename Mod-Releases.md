@@ -30,7 +30,7 @@ Compiled For:
 * Forge 695  
 * Thaumcraft 3.0.5h1  
 
-**Download Universal** (Download Pending)  
+**[Download Universal](http://adf.ly/Ssok0)**  
 **[Changelog](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-108)**  
 **[Repository Tag](https://github.com/Vazkii/ThaumicTinkerer/tree/1.0.8)**  
 *** 
