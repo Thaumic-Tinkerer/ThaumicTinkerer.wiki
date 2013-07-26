@@ -20,6 +20,8 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 [Release 1.0.1](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#101)  
 [Release 1.0](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#10)  
 
+***
+
 ### 1.0.8
 **Released @ 26/Jul/2013**  
 
