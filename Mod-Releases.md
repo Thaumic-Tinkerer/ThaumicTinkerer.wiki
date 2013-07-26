@@ -5,7 +5,7 @@ When you download Thaumic Tinkerer, the zip file comes packaged with a RELEASE_D
 **Version Index**  
 [Minecraft 1.5.2](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#minecraft-152)  
 
-#### [I don't care! Get me the latest release!](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#107)
+#### [I don't care! Get me the latest release!](https://github.com/Vazkii/ThaumicTinkerer/wiki/Mod-Releases#108)
 
 ## Minecraft 1.5.2
 
