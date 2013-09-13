@@ -1,0 +1,90 @@
+Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft blocks be usable as ComputerCraft peripherals. 
+
+### Documentation Index
+**Thaumic Tinkerer:**
+* Dynamism Tablet
+* Kinetic Attractor
+* Corporeal Attractor
+
+**Thaumcraft**
+* Aura Node, Crucible and Arcane Alembic
+* Deconstruction Table
+
+## Dynamism Tablet Commands
+**getRedstone()**  
+_Returns: boolean_  
+Gets if the tablet is in Redstone Control mode.  
+  
+**setRedstone(boolean)**  
+_Returns: nil_  
+Sets the tablet's Redstone Control mode to the one specified.  
+
+**getLeftClick()**  
+_Returns: boolean_  
+Gets if the tablet is in Left Click mode.  
+
+**setLeftClick(boolean)**  
+_Returns: nil_  
+Sets the tablet's click mode to the one specified, false is Left Click, true is Right Click.  
+
+**getRotation()**  
+_Returns: int_  
+Gets the rotation of the tablet.  
+
+**setRotation(int)**  
+_Returns: nil_  
+Sets the tablet's rotation the the one passed in. Valid values are between 0 and 3, inclusive.  
+
+**hasItem()**  
+_Returns: boolean_  
+Gets if the tablet has an item in it.  
+
+**trigger()**  
+_Returns: boolean_  
+Triggers the tablet to do it's action. Even if it normally wouldn't. Returns false if the tablet is already working, true if it triggered.
+
+# Kinetic Attractor Commands
+**isPulling()**  
+_Returns: boolean_  
+Gets if the attractor is pulling in (blue mode).  
+
+**setPulling(boolean)**  
+_Returns: nil_  
+Sets the attractor's mode to the one passed in, true is blue, false is red.  
+
+**getSignal()**  
+_Returns: int_  
+Gets the redstone signal currently being applied to the attractor.  
+
+# Corporeal Attractor Commands
+**Commands Inherited from Kinetic Attractor, see above**
+
+**getAdultSearch()**  
+_Returns: boolean_
+Gets if the attractor is looking for adult animals.  
+
+**setAdultSearch(boolean)**  
+_Returns: nil_  
+Sets the attractor's search mode for animals, true for adults, false for children.  
+
+## Aura Node, Crucible and Arcane Alembic
+**getAspects()**  
+_Returns: string array_  
+Gets an array representing the list of all aspects in the block.
+
+**getAspectCount(string)**  
+_Returns: int_  
+Gets the amount of aspects in the block of the type passed in.  
+
+## Deconstruction Table
+**hasAspect()**  
+_Returns: boolean_  
+Gets if the table has an aspect in it.  
+
+**hasItem()**
+_Returns: boolean_
+Gets if the table has an item in it.  
+
+**getAspect()**
+_Returns: string_  
+Gets the aspect in the table, returns nil if there's none.
