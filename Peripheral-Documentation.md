@@ -2,13 +2,13 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 
 ### Documentation Index
 **Thaumic Tinkerer:**
-* [Dynamism Tablet](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#dynamism-tablet-comamnds)
-* [Kinetic Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#kinetic-attractor-comamnds)
-* [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-comamnds)
+* [Dynamism Tablet](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#dynamism-tablet-commands)
+* [Kinetic Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#kinetic-attractor-commands)
+* [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-commands)
 
 **Thaumcraft**
-* [Aura Node, Crucible and Arcane Alembic](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aura-node-crucible-and-arcane-alembic-comamnds)
-* [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#deconstruction-table-comamnds)
+* [Aura Node, Crucible and Arcane Alembic](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aura-node-crucible-and-arcane-alembic-commands)
+* [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#deconstruction-table-commands)
 
 ## Dynamism Tablet Commands
 **getRedstone()**  
@@ -67,7 +67,7 @@ Gets if the attractor is looking for adult animals.
 _Returns: nil_  
 Sets the attractor's search mode for animals, true for adults, false for children.  
 
-## Aura Node, Crucible and Arcane Alembic Comamnds
+## Aura Node, Crucible and Arcane Alembic Commands
 **getAspects()**  
 _Returns: string array_  
 Gets an array representing the list of all aspects in the block.
