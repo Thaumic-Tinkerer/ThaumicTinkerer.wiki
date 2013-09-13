@@ -81,8 +81,8 @@ Gets the amount of aspects in the block of the type passed in.
 _Returns: boolean_  
 Gets if the table has an aspect in it.  
 
-**hasItem()**
-_Returns: boolean_
+**hasItem()**  
+_Returns: boolean_  
 Gets if the table has an item in it.  
 
 **getAspect()**
