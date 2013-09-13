@@ -2,13 +2,13 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 
 ### Documentation Index
 **Thaumic Tinkerer:**
-* Dynamism Tablet
-* Kinetic Attractor
-* Corporeal Attractor
+* [Dynamism Tablet]([Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#dynamism-tablet-comamnds))
+* [Kinetic Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#kinetic-attractor-comamnds)
+* [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-comamnds)
 
 **Thaumcraft**
-* Aura Node, Crucible and Arcane Alembic
-* Deconstruction Table
+* [Aura Node, Crucible and Arcane Alembic](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aura-node-crucible-and-arcane-alembic-comamnds)
+* [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#deconstruction-table-comamnds)
 
 ## Dynamism Tablet Commands
 **getRedstone()**  
