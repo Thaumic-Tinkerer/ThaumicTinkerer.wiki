@@ -2,7 +2,7 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 
 ### Documentation Index
 **Thaumic Tinkerer:**
-* [Dynamism Tablet]([Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#dynamism-tablet-comamnds))
+* [Dynamism Tablet](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#dynamism-tablet-comamnds)
 * [Kinetic Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#kinetic-attractor-comamnds)
 * [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-comamnds)
 
