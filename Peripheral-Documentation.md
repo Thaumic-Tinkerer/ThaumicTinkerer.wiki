@@ -43,7 +43,7 @@ Gets if the tablet has an item in it.
 _Returns: boolean_  
 Triggers the tablet to do it's action. Even if it normally wouldn't. Returns false if the tablet is already working, true if it triggered.
 
-# Kinetic Attractor Commands
+## Kinetic Attractor Commands
 **isPulling()**  
 _Returns: boolean_  
 Gets if the attractor is pulling in (blue mode).  
@@ -56,7 +56,7 @@ Sets the attractor's mode to the one passed in, true is blue, false is red.
 _Returns: int_  
 Gets the redstone signal currently being applied to the attractor.  
 
-# Corporeal Attractor Commands
+## Corporeal Attractor Commands
 **Commands Inherited from Kinetic Attractor, see above**
 
 **getAdultSearch()**  
@@ -67,7 +67,7 @@ Gets if the attractor is looking for adult animals.
 _Returns: nil_  
 Sets the attractor's search mode for animals, true for adults, false for children.  
 
-## Aura Node, Crucible and Arcane Alembic
+## Aura Node, Crucible and Arcane Alembic Comamnds
 **getAspects()**  
 _Returns: string array_  
 Gets an array representing the list of all aspects in the block.
@@ -76,7 +76,7 @@ Gets an array representing the list of all aspects in the block.
 _Returns: int_  
 Gets the amount of aspects in the block of the type passed in.  
 
-## Deconstruction Table
+## Deconstruction Table Commands
 **hasAspect()**  
 _Returns: boolean_  
 Gets if the table has an aspect in it.  
