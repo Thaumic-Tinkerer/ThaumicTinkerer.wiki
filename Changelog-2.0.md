@@ -1,3 +1,12 @@
+**Build 23**
+* Added support for the Potency enchantment for a few wands from my mod
+* Slow fall enchantment now works when not shifting, and is smoother
+* Fixed wand in creative mode having more vis than it should
+* Moved some researches around
+* Implemented Multiblocks for TC and TT blocks, and Multipart for Candles (ForgeMultipart Required)
+* Added ComputerCraft Peripheral support for Nodes in Jars and Wand Pedestals
+* Added a new focus
+
 **Build 22**
 * Added Telekinesis Focus ID to the config
 * Localized Vampirism enchantment properly
