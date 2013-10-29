@@ -1,32 +1,36 @@
+**Build 24**
+* Fixed Corporeal Attractor dropping as a Kinetic Attractor.
+* Changed ForgeMultipart to be a soft dependency.
+
 **Build 23**
-* Added support for the Potency enchantment for a few wands from my mod
-* Slow fall enchantment now works when not shifting, and is smoother
-* Fixed wand in creative mode having more vis than it should
-* Moved some researches around
-* Implemented Multiblocks for TC and TT blocks, and Multipart for Candles (ForgeMultipart Required)
-* Added ComputerCraft Peripheral support for Nodes in Jars and Wand Pedestals
-* Added a new focus
+* Added support for the Potency enchantment for a few wands from my mod.
+* Slow fall enchantment now works when not shifting, and is smoother.
+* Fixed wand in creative mode having more vis than it should.
+* Moved some researches around.
+* Implemented Multiblocks for TC and TT blocks, and Multipart for Candles (ForgeMultipart Required).
+* Added ComputerCraft Peripheral support for Nodes in Jars and Wand Pedestals.
+* Added a new focus.
 
 **Build 22**
-* Added Telekinesis Focus ID to the config
-* Localized Vampirism enchantment properly
-* Fixed Corporeal Attractor not saving adult/child setting
-* Fix Essentia Funnel not setting the jar to regular Warded Jar when done
-* Fixed the Dynamism Tablet destroying buckets if they were used to milk a cow
-* Fixed Hyperenergetic Nitor not placing properly in caves and closed places
-* Fixed dupe with Osmotic Enchanter with iron/copper capped wands
-* Fixed Osmotic Enchanter sometimes doubling enchantments up
-* Removed lost enchantment flag from Brain in a Jar
+* Added Telekinesis Focus ID to the config.
+* Localized Vampirism enchantment properly.
+* Fixed Corporeal Attractor not saving adult/child setting.
+* Fix Essentia Funnel not setting the jar to regular Warded Jar when done.
+* Fixed the Dynamism Tablet destroying buckets if they were used to milk a cow.
+* Fixed Hyperenergetic Nitor not placing properly in caves and closed places.
+* Fixed dupe with Osmotic Enchanter with iron/copper capped wands.
+* Fixed Osmotic Enchanter sometimes doubling enchantments up.
+* Removed lost enchantment flag from Brain in a Jar.
 
 **Build 21**
-* Fix a major issue with the Osmotic Enchanter crashing the game
-* Fixed an issue with the Essentia Funnel
+* Fix a major issue with the Osmotic Enchanter crashing the game.
+* Fixed an issue with the Essentia Funnel.
 
 **Build 20**
 * Tweaks
 
 **Build 19**
-* Fixed a crash
+* Fixed a crash.
 
 **Build 18**
-* Initial Release
+* Initial Release.
