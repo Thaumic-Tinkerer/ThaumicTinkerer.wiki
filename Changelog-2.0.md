@@ -27,7 +27,7 @@
 * Fixed an issue with the Essentia Funnel.
 
 **Build 20**
-* Tweaks
+* Tweaks.
 
 **Build 19**
 * Fixed a crash.
