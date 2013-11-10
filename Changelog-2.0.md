@@ -1,3 +1,7 @@
+**Build 25**
+* Moved Funnel location in research page to fit with latest changes.
+* Updated Language Files.
+
 **Build 24**
 * Fixed Corporeal Attractor dropping as a Kinetic Attractor.
 * Changed ForgeMultipart to be a soft dependency.
