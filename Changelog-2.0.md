@@ -1,3 +1,7 @@
+**Build 26**
+* Fixed NullPointerError with Dynamism Tablet.
+* Mending Focus does something now (Crafting and Research will come later).
+
 **Build 25**
 * Moved Funnel location in research page to fit with latest changes.
 * Updated Language Files.
