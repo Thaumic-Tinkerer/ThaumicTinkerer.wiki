@@ -7,7 +7,7 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 * [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-commands)
 
 **Thaumcraft**
-* [Aura Node, Crucible and Arcane Alembic](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aura-node-crucible-and-arcane-alembic-commands)
+* [Everything that has Aspects you can see with Goggles of Revealing](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aura-node-crucible-and-arcane-alembic-commands)
 * [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#deconstruction-table-commands)
 
 ## Dynamism Tablet Commands
@@ -68,6 +68,7 @@ _Returns: nil_
 Sets the attractor's search mode for animals, true for adults, false for children.  
 
 ## Aura Node, Crucible and Arcane Alembic Commands
+**Or everything that has Aspects you can see with Goggles of Revealing**  
 **getAspects()**  
 _Returns: string array_  
 Gets an array representing the list of all aspects in the block.
