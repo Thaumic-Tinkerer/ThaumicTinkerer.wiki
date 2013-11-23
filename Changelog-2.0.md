@@ -1,5 +1,9 @@
+**Build 28**
+* Made the mod not crash upon being loaded, oops.
+
 **Build 27**
 * Moved some researches around to make more sense with the latest TT versions.
+* Increased range of Fume Dissipator by 2 blocks.
 * I'm back baby! -Vazkii
 
 **Build 26**
