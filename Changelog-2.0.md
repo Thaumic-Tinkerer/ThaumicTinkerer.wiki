@@ -1,3 +1,7 @@
+**Build 27**
+* Moved some researches around to make more sense with the latest TT versions.
+* I'm back baby! -Vazkii
+
 **Build 26**
 * Fixed NullPointerError with Dynamism Tablet.
 * Mending Focus does something now (Crafting and Research will come later).
