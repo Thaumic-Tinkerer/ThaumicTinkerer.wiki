@@ -1,3 +1,18 @@
+**Build 29**
+* Fix crash all the time, again. Looks like forge changed.
+* Fixed Efreet's Flame focus being weird client-side.
+* Changed slow fall to only work after some time falling.
+* Fixed anti-crash checks in the dynamism tablet.
+* Fixed crash with putting a corporeal magnetizer next to a computer.
+* Add a check to the Dislocation focus to prevent visual anomalies.
+* Remove a stupid println.
+* Fix ascent boost enchantment making the player take more knockback.
+* Change ascent boost enchantment to be smoother.
+* Fixed candle multiparts not working with metadata.
+* Moved some researches around, again.
+* Added peripherals to a bunch more TC blocks
+* Rewrote and added research for the Mending focus.
+
 **Build 28**
 * Made the mod not crash upon being loaded, oops.
 
