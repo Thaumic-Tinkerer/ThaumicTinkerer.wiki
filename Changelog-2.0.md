@@ -1,3 +1,8 @@
+**Build 30**
+* Fixed crash in SMP.
+* Added TE3 energy support to Transvector Interface.
+* Added a new item.
+
 **Build 29**
 * Fix crash all the time, again. Looks like forge changed.
 * Fixed Efreet's Flame focus being weird client-side.
