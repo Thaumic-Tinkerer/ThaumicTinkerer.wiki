@@ -1,3 +1,6 @@
+**Build 32**
+* Fixed Ascent Boost I Enchantment having no effect
+
 **Build 31**
 * (Hopefully) Fixed incompatibility with M&B Battlegear 2.
 * Fixed being able to place books in the Osmotic Enchanter with shift-click.
