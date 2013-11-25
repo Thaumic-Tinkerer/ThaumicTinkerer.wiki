@@ -1,3 +1,10 @@
+**Build 31**
+* (Hopefully) Fixed incompatibility with M&B Battlegear 2.
+* Fixed being able to place books in the Osmotic Enchanter with shift-click.
+* MOAR REFERENCES
+* Added the ability to Camouflage the Transvector Interface by right clicking it with a block.
+* Added 3 items.
+
 **Build 30**
 * Fixed crash in SMP.
 * Added TE3 energy support to Transvector Interface.
