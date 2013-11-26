@@ -1,5 +1,11 @@
+**Build 33**
+* Fixed crash with Quick Draw enchant.
+* Rebalanced the Cursed Spirit's Blade a bit, it has more durability and can get Repair now, but not Vampirism.
+* Removed the ability for the Axe of the Stream to have Flaming Touch, it was causing issues.
+* Fixed the Helmet of Revealing not showing aspects and added the discount to the tooltip.
+
 **Build 32**
-* Fixed Ascent Boost I Enchantment having no effect
+* Fixed Ascent Boost I Enchantment having no effect.
 
 **Build 31**
 * (Hopefully) Fixed incompatibility with M&B Battlegear 2.
