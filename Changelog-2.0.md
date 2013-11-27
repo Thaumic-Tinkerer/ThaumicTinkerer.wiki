@@ -1,3 +1,8 @@
+**Build 34**
+* Fixed Transvector Dislocator not bringing tile entity contents along
+* Added a short cooldown to the Transvector Dislocator to prevent trapping
+* The Transvector Dislocator will no longer pick up unbreakable blocks, anything the portable hole can't or aura nodes. 
+
 **Build 33**
 * Fixed crash with Quick Draw enchant.
 * Rebalanced the Cursed Spirit's Blade a bit, it has more durability and can get Repair now, but not Vampirism.
