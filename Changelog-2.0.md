@@ -1,3 +1,7 @@
+**Build 35**
+* Fix the mod being dependant on CodeChickenCore, oops.
+* If mirrors are disabled in the TC config, the Ender Rift focus and the Transvector Dislocator can't be  researched.
+
 **Build 34**
 * Fixed Transvector Dislocator not bringing tile entity contents along
 * Added a short cooldown to the Transvector Dislocator to prevent trapping
