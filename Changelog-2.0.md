@@ -1,3 +1,7 @@
+**Build 36**
+* Fixed the Essentia Funnel being stupid.
+* Made the Ender Rift focus a bit easier to craft.
+
 **Build 35**
 * Fix the mod being dependant on CodeChickenCore, oops.
 * If mirrors are disabled in the TC config, the Ender Rift focus and the Transvector Dislocator can't be  researched.
