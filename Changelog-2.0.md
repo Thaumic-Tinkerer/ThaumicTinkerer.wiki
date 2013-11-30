@@ -6,6 +6,8 @@
 * The Essentia Funnel now shows how many aspects are on the jar on hover.
 * Fixed the Transvector Dislocator not updating the block moved.
 * Fixed Transvector Blocks being able to be camouflaged with items, getting a null texture.
+* Fixed Cheaty Mode for for the Transvector Blocks not working.
+* A Cheaty Mode Transvector Interface will no longer lose it's binding if there's no tile on the end.
 * Added 2 new things.
 
 **Build 36**
