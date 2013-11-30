@@ -1,3 +1,6 @@
+**Build 38**
+* Fixed compilation crash.
+
 **Build 37**
 * Fixed TT foci stacking.
 * Fixed Vampirism enchantment not working.
