@@ -1,3 +1,13 @@
+**Build 37**
+* Fixed TT foci stacking.
+* Fixed Vampirism enchantment not working.
+* Made the enchanting particles have less gravity.
+* Fixed a bunch of stuff with the Essentia Funnel so it can work well with automation.
+* The Essentia Funnel now shows how many aspects are on the jar on hover.
+* Fixed the Transvector Dislocator not updating the block moved.
+* Fixed Transvector Blocks being able to be camouflaged with items, getting a null texture.
+* Added 2 new things.
+
 **Build 36**
 * Fixed the Essentia Funnel being stupid.
 * Made the Ender Rift focus a bit easier to craft.
