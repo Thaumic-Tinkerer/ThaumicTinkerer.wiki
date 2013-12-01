@@ -1,3 +1,7 @@
+**Build 39**
+* Fixed another compilation crash when opening the research table gui.
+* Fixed crash when clicking the Thaumic Rehabilitator with an empty hand.
+
 **Build 38**
 * Fixed compilation crash.
 
