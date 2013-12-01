@@ -1,3 +1,7 @@
+**Build 40**
+* Fixed ComputerCraft integration not working on clientside.
+* Added Funnel and Repairer to the list of available peripherals.
+
 **Build 39**
 * Fixed another compilation crash when opening the research table gui.
 * Fixed crash when clicking the Thaumic Rehabilitator with an empty hand.
