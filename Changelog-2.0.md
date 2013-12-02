@@ -1,4 +1,9 @@
 **Build 40**
+* Renamed the Thaumic Rehabilitator, it sounded stupid.
+* Buffed the Wand Focus: Efreet's Flame as it was ridiculously expensive, I don't even what was going through my head.
+* Removed the research for the Infused Scribing Tools. The reason for this being they are not function as TC is right now. They will come back when and if a TC hook that I requested is added.
+
+**Build 40**
 * Fixed ComputerCraft integration not working on clientside.
 * Added Funnel and Repairer to the list of available peripherals.
 
