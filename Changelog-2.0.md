@@ -1,3 +1,12 @@
+**Build 42**
+* Fixed the research for Gaseous Illuminae always being instant.
+* Fixed exploit with Osmotic Enchanter where one could enchant items with illegal enchants by switching the items without removing them.
+* Made the Transvector Dislocator's recipe be a lot cheaper.
+* Changed the Transvector Interface to pass inventoryChanged() calls to the bound tile. Should fix issues with some blocks (i.e. Factorization Barrels) looking weird.
+* Added Essentia Tube support to the Transvector Interface.
+* Nerfed the instability in the Dislocation Focus.
+* New stuff?
+
 **Build 41**
 * Renamed the Thaumic Rehabilitator, it sounded stupid.
 * Buffed the Wand Focus: Efreet's Flame as it was ridiculously expensive, I don't even what was going through my head.
