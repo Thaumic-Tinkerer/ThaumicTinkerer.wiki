@@ -1,3 +1,6 @@
+**Build 43**
+* Fixed an IC2 API call on client that was crashing the game.
+
 **Build 42**
 * Fixed the research for Gaseous Illuminae always being instant.
 * Fixed exploit with Osmotic Enchanter where one could enchant items with illegal enchants by switching the items without removing them.
