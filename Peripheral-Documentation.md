@@ -11,6 +11,9 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 **Thaumcraft**
 * [Everything that has Aspects you can see with Goggles of Revealing](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aspect-container-commands)
 * [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#deconstruction-table-commands)
+* [Brain in a Jar](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#brain-in-a-jar-commands)
+* [Arcane Ear](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#arcane-ear-commands)
+* [Arcane Bore](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#arcane-bore-commands)
 
 ## Dynamism Tablet Commands
 **getRedstone()**  
@@ -147,3 +150,54 @@ Gets if the table has an item in it.
 **getAspect()**
 _Returns: string_  
 Gets the aspect in the table, returns nil if there's none.
+
+## Brain in a Jar Commands
+**getXP()**  
+_Returns: int_  
+Gets the amount of XP in the jar.
+
+## Arcane Ear Commands
+**getNote()**  
+_Returns: int_  
+Gets the note the ear is set to.  
+
+**setNote(int)**  
+_Returns: nil_  
+Sets the ear's note to the one passed.  
+
+## Arcane Bore Commands
+**hasPickaxe()**  
+_Returns: boolean_  
+Gets if the bore has a pickaxe.  
+
+**hasFocus()**  
+_Returns: boolean_  
+Gets if the bore has a focus.  
+
+**isPickaxeBroken()**  
+_Returns: boolean_  
+Gets if the pickaxe in the bore (if any) only has 1 durability point left.  
+
+**isWorking()**  
+_Returns: boolean_  
+Gets if the bore is working.  
+
+**getRadius()**  
+_Returns: int_  
+Gets the radius of the bore's mining power.  
+
+**getRadius()**  
+_Returns: int_  
+Gets the speed of the bore's mining power.  
+
+**hasNativeClusters()**  
+_Returns: boolean_  
+Gets if the bore can get native clusters.  
+
+**hasSilkTouch()**  
+_Returns: boolean_  
+Gets if the bore has silk touch.
+
+**getFortune()**  
+_Returns: int_  
+Returns the level of fortune the bore has.
