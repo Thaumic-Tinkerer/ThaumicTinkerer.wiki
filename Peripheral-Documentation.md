@@ -6,9 +6,10 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 * [Kinetic Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#kinetic-attractor-commands)
 * [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-commands)
 * [Aspectalyzer](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aspectalyzer-commands)
+* [Transvector Interface](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#transvector-interface-commands)
 
 **Thaumcraft**
-* [Everything that has Aspects you can see with Goggles of Revealing](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aura-node-crucible-and-arcane-alembic-commands)
+* [Everything that has Aspects you can see with Goggles of Revealing](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aspect-container-commands)
 * [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#deconstruction-table-commands)
 
 ## Dynamism Tablet Commands
@@ -85,7 +86,46 @@ Gets an array representing  the list of all aspects in the item in the inventory
 _Returns: int_  
 Gets the amount of aspects in the item of the type passed in.  
 
-## Aura Node, Crucible and Arcane Alembic Commands
+## Transvector Interface
+**Commands Inherited from Aspect Container, see below**  
+
+**isBound()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to something.  
+
+**isInventory()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to an inventory.  
+
+**isSidedInventory()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to a sided inventory.  
+
+**isFluidContainer()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to a fluid container.  
+
+**isMJHandler()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to a block that accepts MJ power (from BuildCraft).  
+
+**isEUHandler()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to a block that accepts EU power (from IC2).  
+
+**isRFHandler()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to a block that accepts RF power (from Thermal Expansion).  
+
+**isAspectContainer()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to a block that contains aspects (see Aspect Container Commands below, if this is true, these commands can be used).
+
+**isAspectTransport()**  
+_Returns: boolean_  
+Gets if the Transvector Interface is bound to an aspect transport block (a block that can be hooked to essentia tubes).  
+
+## Aspect Container Commands
 **Or everything that has Aspects you can see with Goggles of Revealing**  
 **getAspects()**  
 _Returns: string array_  
