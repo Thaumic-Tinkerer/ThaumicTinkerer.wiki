@@ -86,7 +86,7 @@ Gets an array representing  the list of all aspects in the item in the inventory
 _Returns: int_  
 Gets the amount of aspects in the item of the type passed in.  
 
-## Transvector Interface
+## Transvector Interface Commands
 **Commands Inherited from Aspect Container, see below**  
 
 **isBound()**  
