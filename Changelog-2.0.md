@@ -1,3 +1,10 @@
+**Build 45**
+* Buffed the durability of the Helmet of Revealing.
+* Fixed weird localization with an empty Soul Mould on a Corporeal Attractor.
+* Added Microblock support for the Greatwood and Silverwood planks.
+* Added Peripheral support for a bunch of TC and TT blocks.
+* Added a new block (exclusive to ComputerCraft users).
+
 **Build 44**
 * Fixed Osmotic Enchanter removing it's set enchantments when the wand is removed.
 
