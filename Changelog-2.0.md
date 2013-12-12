@@ -1,3 +1,6 @@
+**Build 46**
+* Fix a ID typo which was making the config all weird.
+
 **Build 45**
 * Buffed the durability of the Helmet of Revealing.
 * Fixed weird localization with an empty Soul Mould on a Corporeal Attractor.
