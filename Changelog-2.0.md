@@ -1,3 +1,8 @@
+**Build 47**
+* Fixed a crash when putting items in the Aspectalyzer.
+* Changed the name of the fake player used by the Dynamism Tablet to localize on clients.
+* Added better documentation for Kinetic Attraction.
+
 **Build 46**
 * Fix a ID typo which was making the config all weird.
 
