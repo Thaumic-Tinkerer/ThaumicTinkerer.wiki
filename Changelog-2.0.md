@@ -1,6 +1,7 @@
 **Builds 48 through 55**
 (48 through 54 were closed beta)  
 * Sorted the mod's creative tab, it's a lot cleaner now.
+* Added a config option to remove the [TT] tooltips from the thauminomicon.
 * Upgraded the Transvector blocks' camouflage code, you can now camo them as glass and other blocks of the like.
 * Removed the Infused Scribing Tools' research for once.
 * Fixed a dupe bug with the Spellbinding Cloth.
