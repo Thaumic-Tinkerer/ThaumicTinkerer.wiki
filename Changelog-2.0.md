@@ -1,3 +1,6 @@
+**Build 56**
+* (KAMI) Fixed a really bad derp involving XP orbs going all over the place when blocks are broken with the Awakened Ichorium Tools.
+
 **Builds 48 through 55**
 (48 through 54 were closed beta)  
 * Sorted the mod's creative tab, it's a lot cleaner now.
