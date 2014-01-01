@@ -1,3 +1,13 @@
+**Builds 48 through 55**
+(48 through 54 were closed beta)  
+* Sorted the mod's creative tab, it's a lot cleaner now.
+* Upgraded the Transvector blocks' camouflage code, you can now camo them as glass and other blocks of the like.
+* Removed the Infused Scribing Tools' research for once.
+* Fixed a dupe bug with the Spellbinding Cloth.
+* Changed the texture for the lightning in the attractors, shouldn't cause issues with other mods that add animated textures any more.
+* Added KAMI, a separate downloadable module that includes a bunch of new, really powerful items.
+* Added two new things for people who don't play with KAMI.
+
 **Build 47**
 * Fixed a crash when putting items in the Aspectalyzer.
 * Changed the name of the fake player used by the Dynamism Tablet to localize on clients.
