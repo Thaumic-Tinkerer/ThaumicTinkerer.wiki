@@ -1,3 +1,14 @@
+**Build 58**
+* Updated the ComputerCraft API.
+* (KAMI) Fixed the Robes of the Stratosphere removing creative mode flight.
+* (KAMI) Changed Vector objects from LWJGL Vector2f to TC Vector3, should fix server crashes with the Leggings of the Burning Mantle.
+* (KAMI) Fixed the Worldshaper's Looking Glass acting really weird with Metadata.
+* (KAMI) Fixed a critical issue with the Black Hole Talisman where it would empty itself case your inventory was full.
+* (KAMI) Changed some logic with the Black Hole Talisman, should fix a potential crash.
+
+**Build 57**
+* Fixed a crash with Ethereal Platforms.
+
 **Build 56**
 * (KAMI) Fixed a really bad derp involving XP orbs going all over the place when blocks are broken with the Awakened Ichorium Tools.
 
