@@ -1,3 +1,11 @@
+**Build 60**
+* Fixed ground level Ethereal Platforms having collision boxes on all sides.
+* Fixed the Ichorcloth armor not protecting from damage, it now protects just a little more than diamond.
+
+**Build 59**
+(This build is for the TC4.1 beta, do not use it unless you have it).
+* Fixed some API/method usage from old versions that doesn't work on 4.1.
+
 **Build 58**
 * Updated the ComputerCraft API.
 * (KAMI) Fixed the Robes of the Stratosphere removing creative mode flight.
