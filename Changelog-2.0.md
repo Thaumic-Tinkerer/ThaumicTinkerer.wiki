@@ -1,3 +1,12 @@
+**Build 61**
+* Allow for blocks with directions (i.e. Furnaces, Pumpkins) to keep the direction in camo blocks
+* Allow for more blocks to be used with camo blocks (i.e. Wood Logs, Quartz Blocks)
+* Fixed the Ethereal Platform breaking instantly.
+* Fixed camo blocks not respecting biome colors
+* Some typo fixes
+* Added a way to turn off the light feature in the Leggings of the Burning Mantle.
+* (KAMI) Added a few new things ;)
+
 **Build 60**
 * Fixed ground level Ethereal Platforms having collision boxes on all sides.
 * Fixed the Ichorcloth armor not protecting from damage, it now protects just a little more than diamond.
