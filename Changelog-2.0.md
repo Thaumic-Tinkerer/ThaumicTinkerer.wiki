@@ -1,3 +1,6 @@
+**Build 62**
+* Fixed Server Crash.
+
 **Build 61**
 * Allow for blocks with directions (i.e. Furnaces, Pumpkins) to keep the direction in camo blocks
 * Allow for more blocks to be used with camo blocks (i.e. Wood Logs, Quartz Blocks)
