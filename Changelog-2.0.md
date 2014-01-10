@@ -5,6 +5,7 @@
 * Fixed camo blocks not respecting biome colors
 * Some typo fixes
 * Added a way to turn off the light feature in the Leggings of the Burning Mantle.
+* Added a config option to specify dimension IDs (for people who change them)
 * (KAMI) Added a few new things ;)
 
 **Build 60**
