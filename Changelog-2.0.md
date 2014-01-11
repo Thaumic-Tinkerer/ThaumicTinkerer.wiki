@@ -1,3 +1,17 @@
+**Build 64**
+* Fixed a crash when using Camo blocks to camo Camo blocks (yo dawg).
+* Fixed a crash with Easymode research and Lost Research Note.
+* Fixed the Leggings of the Burning Mantle not showing the discount tooltip.
+* Fixed Nether/Ender shards being extremely common.
+* Fixed Hyperenergetic Nitor and Protoclay not being in the creative tab.
+* Fixed being able to apply Slow Fall to the Boots of the Horizontal Shield.
+* Fixed the flight status not resetting after taking off the Robes of the Stratosphere.
+* Fixed a multiplayer bug where the Celestial Network would occasionally open it's GUI for a player who wasn't standing on it.
+* Made the Celestial Network GUI easier to navigate.
+* Tweaked the code for the XP Drain focus a bit.
+* Moved the Shadowbeam Focus research to not be in the same place as a research from Thaumic Exploration.
+* Changed the Celestial Pearl recipe to output 2 rather than 1.
+
 **Build 63**
 * Fixed Protoclay not having a config option for ID.
 * Fixed the XP Drain focus sometimes going over the max value on the wand.
