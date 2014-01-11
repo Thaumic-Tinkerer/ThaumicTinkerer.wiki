@@ -1,3 +1,7 @@
+**Build 63**
+* Fixed Protoclay not having a config option for ID.
+* Fixed the XP Drain focus sometimes going over the max value on the wand.
+
 **Build 62**
 * Fixed Server Crash.
 
