@@ -1,3 +1,7 @@
+**Build 65**
+* Fixed some foci not being able to be put in wands.
+* Changed Awakened Ichorium Tools to change mode with **shift**-right click.
+
 **Build 64**
 * Fixed a crash when using Camo blocks to camo Camo blocks (yo dawg).
 * Fixed a crash with Easymode research and Lost Research Note.
