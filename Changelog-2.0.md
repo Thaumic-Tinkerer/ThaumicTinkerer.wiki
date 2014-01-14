@@ -1,3 +1,8 @@
+**Build 66**
+* Fixed a DC when using a Shadowbeam focus in a server.
+* Fixed a crash when right clicking a XP Drain focus.
+* Fixed a dupe involving Dynamism Tablets, bottles and cauldrons.
+
 **Build 65**
 * Fixed some foci not being able to be put in wands.
 * Changed Awakened Ichorium Tools to change mode with **shift**-right click.
