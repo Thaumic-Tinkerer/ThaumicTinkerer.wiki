@@ -1,3 +1,7 @@
+**Build 67**
+* Fixed the Celestial Recall focus not working.
+* Added a config option to remove Ore Dictionary recipes, they cause issues if you have Magical Crops and no other mods that add copper.
+
 **Build 66**
 * Fixed a DC when using a Shadowbeam focus in a server.
 * Fixed a crash when right clicking a XP Drain focus.
