@@ -1,3 +1,6 @@
+**Build 68**
+* (Flaxbeard) Added an API for the osmotic enchanter.
+
 **Build 67**
 * Fixed the Celestial Recall focus not working.
 * Added a config option to remove Ore Dictionary recipes, they cause issues if you have Magical Crops and no other mods that add copper.
