@@ -1,3 +1,8 @@
+**Build 72**
+* WAILA support
+* Added Dissipating turtle
+* (Flaxbeard) Made sure API for osmotic enchanter was in again.
+
 **Build 68**
 * (Flaxbeard) Added an API for the osmotic enchanter.
 
