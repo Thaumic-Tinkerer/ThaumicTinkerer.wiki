@@ -1,3 +1,6 @@
+**Build 73**
+* Fixed artifice tab Crash
+
 **Build 72**
 * WAILA support
 * Added Dissipating turtle
