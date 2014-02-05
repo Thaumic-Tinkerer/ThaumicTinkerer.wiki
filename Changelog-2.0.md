@@ -1,3 +1,6 @@
+**Build 74**
+* Fixed server crash
+
 **Build 73**
 * Fixed artifice tab Crash
 
