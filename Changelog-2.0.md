@@ -1,3 +1,8 @@
+**Build 75 BETA unstable**
+* Added Levitational Locomotive.
+* Fixed issue #189
+* Fixed issue #169
+
 **Build 74**
 * Fixed server crash
 
