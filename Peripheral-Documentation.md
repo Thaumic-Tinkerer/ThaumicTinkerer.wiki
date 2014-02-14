@@ -2,19 +2,19 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 
 ### Documentation Index
 **Thaumic Tinkerer:**
-* [Dynamism Tablet](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#dynamism-tablet-commands)
-* [Kinetic Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#kinetic-attractor-commands)
-* [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-commands)
-* [Aspectalyzer](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aspectalyzer-commands)
-* [Transvector Interface](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#transvector-interface-commands)
+* [Dynamism Tablet](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-dynamism-tablet-commands)
+* [Kinetic Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-kinetic-attractor-commands)
+* [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-corporeal-attractor-commands)
+* [Aspectalyzer](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-aspectalyzer-commands)
+* [Transvector Interface](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-transvector-interface-commands)
 * [Golem Connector](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-golem-connector-commands)
 
 **Thaumcraft**
-* [Everything that has Aspects you can see with Goggles of Revealing](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aspect-container-commands)
-* [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#deconstruction-table-commands)
-* [Brain in a Jar](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#brain-in-a-jar-commands)
-* [Arcane Ear](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#arcane-ear-commands)
-* [Arcane Bore](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#arcane-bore-commands)
+* [Everything that has Aspects you can see with Goggles of Revealing](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-aspect-container-commands)
+* [Deconstruction Table](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-deconstruction-table-commands)
+* [Brain in a Jar](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-brain-in-a-jar-commands)
+* [Arcane Ear](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-arcane-ear-commands)
+* [Arcane Bore](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-arcane-bore-commands)
 
 ## Dynamism Tablet Commands
 **getRedstone()**  
@@ -128,6 +128,7 @@ Gets if the Transvector Interface is bound to a block that contains aspects (see
 **isAspectTransport()**  
 _Returns: boolean_  
 Gets if the Transvector Interface is bound to an aspect transport block (a block that can be hooked to essentia tubes).  
+
 ## Golem Connector Commands
 **getDecorations()**
 _Returns: string array_
