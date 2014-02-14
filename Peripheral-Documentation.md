@@ -130,73 +130,74 @@ _Returns: boolean_
 Gets if the Transvector Interface is bound to an aspect transport block (a block that can be hooked to essentia tubes).  
 
 ## Golem Connector Commands
-**getDecorations()**
-_Returns: string array_
-Gets an array representing the decorations the golem is wearing
+**getDecorations()**  
+_Returns: string array_  
+Gets an array representing the decorations the golem is wearing  
 
-**getPosition()**
-_Returns: X Y Z_
-Returns 3 integers representing the position of the golem
+**getPosition()**  
+_Returns: X Y Z_  
+Returns 3 integers representing the position of the golem  
 
-**getType()**
-_Returns: String_
-Returns the type of the golem
+**getType()**  
+_Returns: String_  
+Returns the type of the golem  
 
-**getHealth()**
-_Returns: Integer_
-Returns the current health of the golem
+**getHealth()**  
+_Returns: Integer_  
+Returns the current health of the golem  
 
-**getCore()**
-_Returns: String_
-Returns the current core in the golem
+**getCore()**  
+_Returns: String_  
+Returns the current core in the golem  
 
-**getHome()**
-_Returns: X Y Z Facing_
-Returns the position and the facing of the block the golem is attached to
+**getHome()**  
+_Returns: X Y Z Facing_  
+Returns the position and the facing of the block the golem is attached to  
 
-**setHome(X,Y,Z,Facing)**
-_Returns: X Y Z Facing_
-Sets the block the golem is attached to and the facing, returns the new position
-**Marker Table**
-Table containing a marker
-* posX - X Position of the marker
-* posY - Y Position of the marker
-* posZ - Z Position of the marker
-* side - Side of the block the marker is on
-* color - color of the marker
-* dim - dimension the marker is in 
+**setHome(X,Y,Z,Facing)**  
+_Returns: X Y Z Facing_  
+Sets the block the golem is attached to and the facing, returns the new position  
 
-**getMarkers()**
-_Returns: Marker Table Array_
-Returns an array of Marker tables.
+**Marker Table**  
+Table containing a marker  
+* posX - X Position of the marker  
+* posY - Y Position of the marker  
+* posZ - Z Position of the marker  
+* side - Side of the block the marker is on  
+* color - color of the marker  
+* dim - dimension the marker is in   
 
-**setMarkers(Marker table Array)**
-_Returns: Marker Table Array_
-Sets the markers on a golem, returns the new list
+**getMarkers()**  
+_Returns: Marker Table Array_  
+Returns an array of Marker tables.  
 
-**newMarker()**
-_Returns: Blank Marker table_
-Returns a blank marker for a golem **It does not save it**
+**setMarkers(Marker table Array)**  
+_Returns: Marker Table Array_  
+Sets the markers on a golem, returns the new list  
 
-**addMarker(Marker table)**
-_Returns: Marker table_
-Adds the marker to the end of the marker list
+**newMarker()**  
+_Returns: Blank Marker table_  
+Returns a blank marker for a golem **It does not save it**  
 
-**saveMarker(Integer,Marker table)**
-_Returns: Marker table_
-Saves the Marker table at the position given
+**addMarker(Marker table)**  
+_Returns: Marker table_  
+Adds the marker to the end of the marker list  
 
-**deleteMarker(Integer)**
-_Returns: Nothing_
-Deletes the Marker at the position given
+**saveMarker(Integer,Marker table)**  
+_Returns: Marker table_  
+Saves the Marker table at the position given  
+  
+**deleteMarker(Integer)**  
+_Returns: Nothing_  
+Deletes the Marker at the position given  
 
-**getMarker(Integer)**
-_Returns: Marker table_
-Returns given Marker Table
+**getMarker(Integer)**  
+_Returns: Marker table_  
+Returns given Marker Table  
 
-**getMarkerCount()**
-_Returns: Integer_
-Returns amount of markers on the golem
+**getMarkerCount()**  
+_Returns: Integer_  
+Returns amount of markers on the golem  
 
 
 ## Aspect Container Commands
