@@ -7,7 +7,7 @@ Thaumic Tinkerer makes some of it's blocks, along with some base Thaumcraft bloc
 * [Corporeal Attractor](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#corporeal-attractor-commands)
 * [Aspectalyzer](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aspectalyzer-commands)
 * [Transvector Interface](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#transvector-interface-commands)
-* [Golem Connector](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#golem-connector-commands)
+* [Golem Connector](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#wiki-golem-connector-commands)
 
 **Thaumcraft**
 * [Everything that has Aspects you can see with Goggles of Revealing](https://github.com/Vazkii/ThaumicTinkerer/wiki/Peripheral-Documentation#aspect-container-commands)
