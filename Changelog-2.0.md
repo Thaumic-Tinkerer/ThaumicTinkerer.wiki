@@ -1,3 +1,9 @@
+**Build 91**
+* Added Golem Connector
+* Added Tinkers Construct compatibility
+* Added Ender storage compatibility
+* Altered Dislocation Focus to store block on focus
+
 **Build 75 BETA unstable** 05/02/2014
 * Added Levitational Locomotive.
 * Fixed issue #189
