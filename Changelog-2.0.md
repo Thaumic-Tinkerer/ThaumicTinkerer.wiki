@@ -1,3 +1,6 @@
+**Build 92**
+* Added config for dimension Id.
+
 **Build 91**
 * Added Golem Connector
 * Added Tinkers Construct compatibility
