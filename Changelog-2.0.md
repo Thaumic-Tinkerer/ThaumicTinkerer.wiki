@@ -1,3 +1,6 @@
+**Build 97**
+* Bedrock dimension has 1/6 of the ores. Now it looks sad and lonely.
+
 **Build 96**
 * Make some research not-hidden
 * Fixed: Excavation focus can break bedrock
