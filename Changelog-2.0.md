@@ -1,3 +1,16 @@
+**Build 96**
+* Make some research not-hidden
+* Fixed: Excavation focus can break bedrock
+
+**Build 95**
+* Changed default dimension ID from 19 to -19
+
+**Build 94**
+* Removed special bedrock biome
+
+**Build 93**
+* Recreated Thaumic Tinkerer research tree
+
 **Build 92**
 * Added config for dimension Id.
 
