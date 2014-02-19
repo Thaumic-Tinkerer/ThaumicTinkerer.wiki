@@ -1,3 +1,6 @@
+**Build 98**
+* Fixed Ichorium wand components.
+
 **Build 97**
 * Bedrock dimension has 1/6 of the ores. Now it looks sad and lonely.
 
