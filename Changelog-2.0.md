@@ -1,3 +1,12 @@
+**Build 99**
+* Update German Translations
+* Config file for bedrock dimension ore density
+* Updated vis discounting to work with 4.1
+* Removed ability of staffs to work in enchanter, at Azanor's request
+* Fix withers breaking bedrock
+* Fix potential compatibility issues
+* Fix AoE pickaxe if bedrock dimension is disabled
+
 **Build 98**
 * Fixed Ichorium wand components.
 
