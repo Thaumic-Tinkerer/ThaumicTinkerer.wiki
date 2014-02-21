@@ -1,3 +1,10 @@
+**Build 101**
+* Removed Locomotive's entity movement
+* Added blacklist for spawning ores in the bedrock dimension
+* Fixed bug where conflicting enchantments could be applied in the enchanter
+* Fix error with disabling dimension
+* KAMI research is no longer hidden.
+
 **Build 99**
 * Update German Translations
 * Config file for bedrock dimension ore density
