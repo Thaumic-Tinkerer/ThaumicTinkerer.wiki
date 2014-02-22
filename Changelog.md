@@ -1,3 +1,5 @@
+NOTE: THIS IS OUT OF DATE. HORRIBLY OUT OF DATE. THIS IS FOR OLD VERSIONS. YOU SHOULD BE LOOKING AT CHANGELOG 2.0
+
 **Release Index**  
 [Release 1.0.8](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-108)  
 [Release 1.0.7](https://github.com/Vazkii/ThaumicTinkerer/wiki/Changelog#release-107)  
