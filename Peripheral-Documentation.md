@@ -258,7 +258,7 @@ Gets if the bore is working.
 _Returns: int_  
 Gets the radius of the bore's mining power.  
 
-**getRadius()**  
+**getSpeed()**  
 _Returns: int_  
 Gets the speed of the bore's mining power.  
 
