@@ -1,3 +1,6 @@
+**Build 130**
+* Fixed crash cased by kami and mirrors interaction
+
 **Build 127**
 * Made erroring focii only available when mirrors enabled
 * Made Thaumic Tinkerer add CC API to Void jars
