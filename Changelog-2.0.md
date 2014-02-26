@@ -1,3 +1,7 @@
+**Build 127**
+* Made erroring focii only available when mirrors enabled
+* Made Thaumic Tinkerer add CC API to Void jars
+
 **Build 101**
 * Removed Locomotive's entity movement
 * Added blacklist for spawning ores in the bedrock dimension
