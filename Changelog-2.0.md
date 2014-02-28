@@ -4,6 +4,7 @@
 **Build 127**
 * Made erroring focii only available when mirrors enabled
 * Made Thaumic Tinkerer add CC API to Void jars
+* Attempt to fix crash with updating ichor wands
 
 **Build 101**
 * Removed Locomotive's entity movement
