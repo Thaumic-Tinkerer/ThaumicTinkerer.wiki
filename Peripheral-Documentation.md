@@ -203,8 +203,14 @@ Returns amount of markers on the golem
 ## Aspect Container Commands
 **Or everything that has Aspects you can see with Goggles of Revealing**  
 **getAspects()**  
-_Returns: string array_  
-Gets an array representing the list of all aspects in the block.
+_Returns: table array_  
+Gets an array of tables representing the list of all aspects in the block.
+
+Format:
+    {
+       [name: aspectName,quantity: aspectAmount],
+       .....
+    }
 
 **getAspectCount(string)**  
 _Returns: int_  
